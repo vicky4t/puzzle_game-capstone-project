@@ -1,0 +1,77 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --blue-primary:   #414BEA;
+  --blue-dark:      #190482;
+  --blue-light:     #D9E2FF;
+  --orange-accent:  #F05537;
+  --purple-accent:  #7752FE;
+  --bg-light:       #F6F5F5;
+  --bg-white:       #FFFFFF;
+  --text-dark:      #222222;
+  --text-mid:       #3D3B40;
+  --correct:        #414BEA;
+  --present:        #F05537;
+  --absent:         #3D3B40;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#root {
+  width: 100%;
+  max-width: 480px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+@keyframes shake {
+  0%   { transform: translateX(0); }
+  15%  { transform: translateX(-6px); }
+  30%  { transform: translateX(6px); }
+  45%  { transform: translateX(-6px); }
+  60%  { transform: translateX(6px); }
+  75%  { transform: translateX(-4px); }
+  90%  { transform: translateX(4px); }
+  100% { transform: translateX(0); }
+}
+
+.shake {
+  animation: shake 0.5s ease;
+}
+
+@keyframes flip {
+  0%   { transform: scaleY(1); }
+  50%  { transform: scaleY(0); }
+  100% { transform: scaleY(1); }
+}
+
+.tile-flip {
+  animation: flip 0.4s ease;
+}
+
+@media (max-width: 600px) {
+  .game-layout {
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  .heatmap-side {
+    width: 100% !important;
+    padding-top: 0 !important;
+  }
+}
